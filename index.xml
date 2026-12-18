@@ -6,8 +6,15 @@
     <description>Recent content on h4m0r&#39;s Blog</description>
     <generator>Hugo</generator>
     <language>zh</language>
-    <lastBuildDate>Mon, 24 Mar 2025 14:43:56 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://hamor.top/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>隐私政策</title>
+      <link>https://hamor.top/privacy/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://hamor.top/privacy/</guid>
+      <description>了解访问 hamor.top、发表评论和联系我时，哪些信息会被处理，以及如何管理 Cookie 和申请删除留言。</description>
+    </item>
     <item>
       <title>Mac M芯片Pwn环境部署</title>
       <link>https://hamor.top/posts/tech/mac-m%E8%8A%AF%E7%89%87pwn%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2/</link>
@@ -118,29 +125,7 @@
       <link>https://hamor.top/about/</link>
       <pubDate>Wed, 10 Apr 2024 17:57:28 +0800</pubDate>
       <guid>https://hamor.top/about/</guid>
-      <description>&lt;p style=&#34;font-size: 25px;&#34;&gt;关于我&lt;/p&gt;
-&lt;table&gt;
-	&lt;thead&gt;
-			&lt;tr&gt;
-					&lt;th&gt;&lt;/th&gt;
-					&lt;th&gt;&lt;/th&gt;
-			&lt;/tr&gt;
-	&lt;/thead&gt;
-	&lt;tbody&gt;
-			&lt;tr&gt;
-					&lt;td&gt;英文名:&lt;/td&gt;
-					&lt;td&gt;h4m0r&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;职业:&lt;/td&gt;
-					&lt;td&gt;xxx&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;运动:&lt;/td&gt;
-					&lt;td&gt;跑步、乒乓球、篮球&lt;/td&gt;
-			&lt;/tr&gt;
-	&lt;/tbody&gt;
-&lt;/table&gt;</description>
+      <description>我是 h4m0r，这里记录我用 Mac、折腾 NAS 和搭建博客时遇到的问题，也分享网络安全学习笔记。</description>
     </item>
   </channel>
 </rss>
