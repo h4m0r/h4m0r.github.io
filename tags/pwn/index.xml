@@ -4,17 +4,16 @@
     <title>Pwn on h4m0r&#39;s Blog</title>
     <link>https://hamor.top/tags/pwn/</link>
     <description>Recent content in Pwn on h4m0r&#39;s Blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
-    <lastBuildDate>Mon, 24 Mar 2025 14:43:56 +0800</lastBuildDate><atom:link href="https://hamor.top/tags/pwn/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 24 Mar 2025 14:43:56 +0800</lastBuildDate>
+    <atom:link href="https://hamor.top/tags/pwn/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mac M芯片Pwn环境部署</title>
       <link>https://hamor.top/posts/tech/mac-m%E8%8A%AF%E7%89%87pwn%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2/</link>
       <pubDate>Mon, 24 Mar 2025 14:43:56 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/tech/mac-m%E8%8A%AF%E7%89%87pwn%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2/</guid>
       <description>Mac M芯片Pwn环境部署</description>
     </item>
-    
   </channel>
 </rss>

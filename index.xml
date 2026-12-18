@@ -4,86 +4,70 @@
     <title>h4m0r&#39;s Blog</title>
     <link>https://hamor.top/</link>
     <description>Recent content on h4m0r&#39;s Blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
-    <lastBuildDate>Mon, 24 Mar 2025 14:43:56 +0800</lastBuildDate><atom:link href="https://hamor.top/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 24 Mar 2025 14:43:56 +0800</lastBuildDate>
+    <atom:link href="https://hamor.top/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mac M芯片Pwn环境部署</title>
       <link>https://hamor.top/posts/tech/mac-m%E8%8A%AF%E7%89%87pwn%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2/</link>
       <pubDate>Mon, 24 Mar 2025 14:43:56 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/tech/mac-m%E8%8A%AF%E7%89%87pwn%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2/</guid>
       <description>Mac M芯片Pwn环境部署</description>
     </item>
-    
     <item>
       <title>威联通NAS Docker部署CodiMD及环境变量修改解决方案</title>
       <link>https://hamor.top/posts/read/%E5%A8%81%E8%81%94%E9%80%9Anas-docker%E9%83%A8%E7%BD%B2codimd%E5%8F%8A%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E4%BF%AE%E6%94%B9%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/</link>
       <pubDate>Sun, 02 Mar 2025 20:14:37 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/read/%E5%A8%81%E8%81%94%E9%80%9Anas-docker%E9%83%A8%E7%BD%B2codimd%E5%8F%8A%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E4%BF%AE%E6%94%B9%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/</guid>
       <description>威联通NAS Docker部署CodiMD及环境变量修改解决方案</description>
     </item>
-    
     <item>
       <title>Mac主机无法SSH连接本地虚拟机解决方案</title>
       <link>https://hamor.top/posts/read/mac%E4%B8%BB%E6%9C%BA%E6%97%A0%E6%B3%95ssh%E8%BF%9E%E6%8E%A5%E6%9C%AC%E5%9C%B0%E8%99%9A%E6%8B%9F%E6%9C%BA%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/</link>
       <pubDate>Thu, 09 Jan 2025 10:34:41 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/read/mac%E4%B8%BB%E6%9C%BA%E6%97%A0%E6%B3%95ssh%E8%BF%9E%E6%8E%A5%E6%9C%AC%E5%9C%B0%E8%99%9A%E6%8B%9F%E6%9C%BA%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/</guid>
       <description>mac主机无法SSH连接本地虚拟机解决方案</description>
     </item>
-    
     <item>
       <title>安全内网渗透技术基础</title>
       <link>https://hamor.top/posts/tech/%E5%AE%89%E5%85%A8%E5%86%85%E7%BD%91%E6%B8%97%E9%80%8F%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80/</link>
       <pubDate>Sat, 05 Oct 2024 09:25:07 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/tech/%E5%AE%89%E5%85%A8%E5%86%85%E7%BD%91%E6%B8%97%E9%80%8F%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80/</guid>
       <description>网络安全内网渗透技术基础</description>
     </item>
-    
     <item>
       <title>利用CloudFlare和jsDelivr免费加速GitHub图床等静态资源</title>
       <link>https://hamor.top/posts/blog/%E5%88%A9%E7%94%A8cloudflare%E5%92%8Cjsdelivr%E5%85%8D%E8%B4%B9%E5%8A%A0%E9%80%9Fgithub%E5%9B%BE%E5%BA%8A%E7%AD%89%E9%9D%99%E6%80%81%E8%B5%84%E6%BA%90/</link>
       <pubDate>Sat, 24 Aug 2024 10:10:19 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/blog/%E5%88%A9%E7%94%A8cloudflare%E5%92%8Cjsdelivr%E5%85%8D%E8%B4%B9%E5%8A%A0%E9%80%9Fgithub%E5%9B%BE%E5%BA%8A%E7%AD%89%E9%9D%99%E6%80%81%E8%B5%84%E6%BA%90/</guid>
       <description>利用CloudFlare和jsDelivr免费加速GitHub图床等静态资源</description>
     </item>
-    
     <item>
       <title>使用PicGo&#43;GitHub搭建博客图床</title>
       <link>https://hamor.top/posts/blog/%E4%BD%BF%E7%94%A8picgo&#43;github%E6%90%AD%E5%BB%BA%E5%8D%9A%E5%AE%A2%E5%9B%BE%E5%BA%8A/</link>
       <pubDate>Sat, 22 Jun 2024 14:54:05 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/blog/%E4%BD%BF%E7%94%A8picgo&#43;github%E6%90%AD%E5%BB%BA%E5%8D%9A%E5%AE%A2%E5%9B%BE%E5%BA%8A/</guid>
       <description>使用PicGo&#43;GitHub仓库搭建博客系统的图床</description>
     </item>
-    
     <item>
       <title>Hugo博客增加Twikoo评论系统</title>
       <link>https://hamor.top/posts/blog/hugo%E5%8D%9A%E5%AE%A2%E5%A2%9E%E5%8A%A0twikoo%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F/</link>
       <pubDate>Wed, 15 May 2024 19:36:02 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/blog/hugo%E5%8D%9A%E5%AE%A2%E5%A2%9E%E5%8A%A0twikoo%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F/</guid>
       <description>Hugo博客增加Twikoo评论系统</description>
     </item>
-    
     <item>
       <title>Mac下使用hugo和GithubPages搭建个人博客</title>
       <link>https://hamor.top/posts/blog/mac%E4%B8%8B%E4%BD%BF%E7%94%A8hugo%E5%92%8Cgithubpages%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</link>
       <pubDate>Fri, 12 Apr 2024 16:12:48 +0800</pubDate>
-      
       <guid>https://hamor.top/posts/blog/mac%E4%B8%8B%E4%BD%BF%E7%94%A8hugo%E5%92%8Cgithubpages%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</guid>
       <description>hugo和GithubPages搭建个人博客</description>
     </item>
-    
     <item>
       <title>友链</title>
       <link>https://hamor.top/links/</link>
       <pubDate>Wed, 10 Apr 2024 17:57:52 +0800</pubDate>
-      
       <guid>https://hamor.top/links/</guid>
       <description>&lt;br/&gt;
 &lt;br/&gt;
@@ -93,30 +77,30 @@
 &lt;div style=&#34;font-size: 20px;&#34; class=&#34;youlian&#34;&gt;👉友链格式&lt;/div&gt;
 &lt;div style=&#34;font-size: 16px;&#34;&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;&lt;/th&gt;
-          &lt;th&gt;&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;名称：&lt;/td&gt;
-          &lt;td&gt;h4mor&amp;rsquo;s Blog&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;网址：&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.h4m0r.cn&#34;&gt;https://www.h4m0r.cn&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;图标：&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.h4m0r.cn/img/Q.gif&#34;&gt;https://www.h4m0r.cn/img/Q.gif&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;描述：&lt;/td&gt;
-          &lt;td&gt;一个记录生活、知识、阅读的博客&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;&lt;/th&gt;
+					&lt;th&gt;&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;名称：&lt;/td&gt;
+					&lt;td&gt;h4m0r&amp;#39;s Blog&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;网址：&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://hamor.top&#34;&gt;https://hamor.top&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;图标：&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://hamor.top/img/Q.gif&#34;&gt;https://hamor.top/img/Q.gif&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;描述：&lt;/td&gt;
+					&lt;td&gt;一个记录生活、知识、阅读的博客&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;/div&gt;
 &lt;br/&gt;
@@ -129,39 +113,34 @@
 
 &gt; 787018782 --&gt;</description>
     </item>
-    
     <item>
       <title>关于</title>
       <link>https://hamor.top/about/</link>
       <pubDate>Wed, 10 Apr 2024 17:57:28 +0800</pubDate>
-      
       <guid>https://hamor.top/about/</guid>
       <description>&lt;p style=&#34;font-size: 25px;&#34;&gt;关于我&lt;/p&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;&lt;/th&gt;
-          &lt;th&gt;&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;英文名:&lt;/td&gt;
-          &lt;td&gt;H4m0r&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;职业:&lt;/td&gt;
-          &lt;td&gt;xxx&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;运动:&lt;/td&gt;
-          &lt;td&gt;跑步、乒乓球、篮球&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;&lt;/th&gt;
+					&lt;th&gt;&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;英文名:&lt;/td&gt;
+					&lt;td&gt;h4m0r&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;职业:&lt;/td&gt;
+					&lt;td&gt;xxx&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;运动:&lt;/td&gt;
+					&lt;td&gt;跑步、乒乓球、篮球&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;</description>
     </item>
-    
-    
-    
   </channel>
 </rss>
